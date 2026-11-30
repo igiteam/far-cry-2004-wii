@@ -1,12 +1,12 @@
-# far-cry-2004
+# far-cry-2004-wii
 ## Far Cry 2004
 Crytec cryengine far cry 2004 far-cry-1.34-complete
 
 ## Github Treeview
-[https://treegit.macosxjs.com/?url=igiteam/far-cry-2004](https://treegit.macosxjs.com/?url=igiteam/far-cry-2004)
+[https://treegit.macosxjs.com/?url=igiteam/far-cry-2004-wii](https://treegit.macosxjs.com/?url=igiteam/far-cry-2004-wii)
 
 ## Github Tree Api Direct JSON
-[https://api.github.com/repos/igiteam/far-cry-2004/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/far-cry-2004/git/trees/main?recursive=1)
+[https://api.github.com/repos/igiteam/far-cry-2004-wii/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/far-cry-2004-wii/git/trees/main?recursive=1)
 
 ## Base gameplay
 [![farcryigi1](https://img.youtube.com/vi/Hqrr6yR5CwY/maxresdefault.jpg)](https://ytembed.macosxjs.com/?SHFycjZ5UjVDd1k)
@@ -30,9 +30,9 @@ Crytec cryengine far cry 2004 far-cry-1.34-complete
 
 [![Far cry 1 Sandbox Editor creating a map tutorial no4](https://img.youtube.com/vi/ijnlG84gcqs/hqdefault.jpg)](https://ytembed.macosxjs.com/?aWpubEc4NGdjcXM)
 
-[![Far Cry Vengeance](https://raw.githubusercontent.com/igiteam/far-cry-2004/refs/heads/main/farcryvengeance.png)](https://vimm.net/vault/64042)
+[![Far Cry Vengeance](https://raw.githubusercontent.com/igiteam/far-cry-2004-wii/refs/heads/main/farcryvengeance.png)](https://vimm.net/vault/64042)
 
-[![Far Cry 2004](https://raw.githubusercontent.com/igiteam/far-cry-2004/refs/heads/main/farcry1.jpg)](https://archive.org/details/far-cry_202402)
+[![Far Cry 2004](https://raw.githubusercontent.com/igiteam/far-cry-2004-wii/refs/heads/main/farcry1.jpg)](https://archive.org/details/far-cry_202402)
 
 
 # FarCry
