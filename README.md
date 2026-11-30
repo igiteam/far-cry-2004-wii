@@ -1,6 +1,6 @@
 # far-cry-2004-wii
 ## Far Cry 2004
-Crytec cryengine far cry 2004 far-cry-1.34-complete
+Crytec cryengine far cry 2004 far-cry-1.34-complete far-cry-vengeance-wii
 
 ## Github Treeview
 [https://treegit.macosxjs.com/?url=igiteam/far-cry-2004-wii](https://treegit.macosxjs.com/?url=igiteam/far-cry-2004-wii)
